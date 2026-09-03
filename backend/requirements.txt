@@ -2,8 +2,9 @@ fastapi
 uvicorn[standard]
 pydantic
 pydantic-settings
-psycopg2-binary
+psycopg[binary]
 pgvector
+redis
 openai
 httpx
 python-dotenv

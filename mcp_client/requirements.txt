@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+fastmcp==4.0.1
+httpx==0.28.1
+openai
+pydantic
+pydantic-settings
+python-dotenv
+pytest
