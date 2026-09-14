@@ -1,6 +1,9 @@
 .env
+.env.*
 .venv
 __pycache__
-.pytest_cache
-tests
 *.pyc
+.pytest_cache
+.cache
+.git
+tests
