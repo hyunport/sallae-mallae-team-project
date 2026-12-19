@@ -179,3 +179,11 @@ docker compose -f compose.release.yml down -v    # DB·Redis 데이터까지 삭
 | 필수 Agent 산출물 | [아키텍처 설계서](docs/architecture/agent-architecture.md), [시험 결과 보고서](docs/reports/agent-test-report.md)                                        |
 | 추가 산출물       | API·DB·화면 설계서, 개발 계획, Mermaid 원본과 라이트/다크 SVG, [30케이스 하네스·원본 실측](tests/scenarios/agent_eval/README.md), Backend 서술 채택 시험 |
 | 제출 확인 근거    | 문서에 실제 구현·원본 지표·남은 한계를 기록하며, 성찰 브랜치 실측과 live 환경 운영 이력을 구분합니다                                                           |
+
+---
+
+## 6. 회고 (Velog)
+
+- [Team Project 2-1 | "종목 추천·목표주가"를 일부러 빼고 계약서부터 쓴 이유 📊](https://velog.io/@hyunport/Team-Project-2-1-%EC%A2%85%EB%AA%A9-%EC%B6%94%EC%B2%9C%EB%AA%A9%ED%91%9C%EC%A3%BC%EA%B0%80%EB%A5%BC-%EC%9D%BC%EB%B6%80%EB%9F%AC-%EB%B9%BC%EA%B3%A0-%EA%B3%84%EC%95%BD%EC%84%9C%EB%B6%80%ED%84%B0-%EC%93%B4-%EC%9D%B4%EC%9C%A0)
+- [Team Project 2-2 | MCP 4개를 묶은 Client와 한국투자증권 현재가 MCP 오류 해결 🔌](https://velog.io/@hyunport/Team-Project-2-2-MCP-4%EA%B0%9C%EB%A5%BC-%EB%AC%B6%EC%9D%80-Client%EC%99%80-%ED%95%9C%EA%B5%AD%ED%88%AC%EC%9E%90%EC%A6%9D%EA%B6%8C-%ED%98%84%EC%9E%AC%EA%B0%80-MCP-%EC%98%A4%EB%A5%98-%ED%95%B4%EA%B2%B0)
+- [Team Project 2-3 | 첫 팀장으로 1차 기준을 적용해 본 운영·발표 회고 🧭](https://velog.io/@hyunport/Team-Project-2-3-%EC%B2%AB-%ED%8C%80%EC%9E%A5%EC%9C%BC%EB%A1%9C-1%EC%B0%A8-%EA%B8%B0%EC%A4%80%EC%9D%84-%EC%A0%81%EC%9A%A9%ED%95%B4-%EB%B3%B8-%EC%9A%B4%EC%98%81%EB%B0%9C%ED%91%9C-%ED%9A%8C%EA%B3%A0)
